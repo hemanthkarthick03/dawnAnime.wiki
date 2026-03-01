@@ -1,0 +1,1 @@
+Copyrights ©️ Rights Reserved 2026
